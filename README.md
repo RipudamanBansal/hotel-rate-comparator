@@ -2,10 +2,6 @@
 
 Staywise is a full stack TypeScript assessment project. The React app gives travelers a polished city and date search. An Express API starts a Temporal workflow, which asks two mock hotel suppliers for rates in parallel, handles supplier errors and retries, and returns the cheapest available result.
 
-## Assignment summary
-
-Build a full stack hotel search application using React/Next.js, Node.js, TypeScript, Express (or a similar framework), and Temporal. The UI needs city, check-in, and check-out inputs, a loading state, a clear error state, and a result with hotel name, price, and supplier. The backend needs a `/api/search-hotels` endpoint and two mock supplier endpoints (`/supplierA/hotels` and `/supplierB/hotels`) that can simulate delays, timeouts, empty results, and server errors. Supplier calls should run concurrently; the workflow should select the cheapest hotel, retry transient errors, handle slow suppliers, and stop cleanly when canceled. Tests should cover cheapest-rate selection, ties, empty and failed suppliers, retry behavior, timeout/cancellation behavior, and the UI/API path. Submission also asks for setup instructions, tests, known limitations, and repository access for the assessor.
-
 ## Requirements
 
 - Node.js 20 or newer and npm 10 or newer
